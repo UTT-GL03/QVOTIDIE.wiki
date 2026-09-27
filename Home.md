@@ -1,3 +1,3 @@
 Ce wiki détaille étape par étape une méthode pour **réduire l'impact environnemental d'un service numérique** développée à l'UTT dans le cadre de l'unité d'enseignement du même nom.
 
-L'exemple traité est celui d'un quotidien national d'information. Le rapport est sous licence CC BY-SA ce qui signifie que vous pouvez librement l'adapter pour un autre service numérique à condition de faire référence à ce projet et le de diffuser sous la même licence.
+L'exemple traité est celui d'un quotidien national d'information. Le projet est sous licence Affero GPL ce qui signifie que vous pouvez librement l'adapter pour un autre service numérique à condition de faire référence à ce projet et à diffuser votre projet sous la même licence.
